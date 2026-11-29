@@ -8,8 +8,8 @@ from dictionaries.idoma import idoma
 # STORING THE DICTIONARIES
 all_dicts = {
     "1": ("igbo", igbo),
-    "2": ("hauusa", Hausa),
+    "2": ("hauusa", hausa),
     "3": ("yoruba", yoruba),
-    "4": ("esan", Esan),
+    "4": ("esan", esan),
     "5": ("idoma", idoma),
 }
