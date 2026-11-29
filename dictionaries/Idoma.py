@@ -1,4 +1,4 @@
-idoma_dict = {
+idoma = {
     "come": "Wa",
     "chair": "Ochokpo",
     "water": "Ami",
