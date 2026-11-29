@@ -1,4 +1,4 @@
-Esan_dict = {
+Esan= {
 "come" : "Bhre",
 "chair" : "Aya",
 "water" : "Amén",
