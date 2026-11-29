@@ -1,0 +1,28 @@
+# English to Hausa Dictionary
+
+hausa = {
+    "Come": "Zo",
+    "Chair": "Kujera",
+    "Water": "Ruwa",
+    "Money": "Kudi",
+    "Plate": "Faranti",
+    "Good morning": "Ina kwana",
+    "Thank you": "Na gode",
+    "Sit down": "Zauna",
+    "Eat food": "Ci abinci",
+    "Turn around": "Juya",
+    "Stand up": "Tashi",
+    "Welcome": "Barka da zuwa",
+    "Come home": "Zo gida",
+    "It's beautiful": "Yana da kyau",
+    "Go back": "Koma baya",
+    "Give me": "Ba ni",
+    "Please": "Don Allah",
+    "Keep moving": "Ci gaba da tafiya",
+    "Go to sleep": "Je ka kwanta",
+    "What is your name": "Menene sunanka?",
+    "Hello": "Sannu",
+    "How are you": "Yaya kake?",
+    "I'm fine": "Lafiya lau",
+    "Goodbye": "Sai anjima"
+}
