@@ -1,4 +1,3 @@
-dictionary={
 yoruba = {
     "Come": "Wá",
     "Chair": "Àga",
@@ -27,4 +26,4 @@ yoruba = {
 }
 
 
-}
+
