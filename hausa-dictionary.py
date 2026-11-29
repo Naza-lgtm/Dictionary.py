@@ -28,9 +28,3 @@ dictionary = {
     "goodbye": "Sai anjima"
 }
 
-word = input("Enter an English word or phrase: ").lower().strip()
-
-if word in dictionary:
-    print("Hausa translation:", dictionary[word])
-else:
-    print("Sorry, this word is not in the dictionary.")
