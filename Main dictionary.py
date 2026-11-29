@@ -13,3 +13,10 @@ all_dicts = {
     "4": ("esan", esan),
     "5": ("idoma", idoma),
 }
+#Welcome Menu
+print("Welcome to Multilingual Dictionary!")
+print("1. Igbo")
+print("2. Hausa")
+print("3. Yoruba")
+print("4. Esan")
+print("5. Idoma")
