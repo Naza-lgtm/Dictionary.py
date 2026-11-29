@@ -5,3 +5,11 @@ from dictionaries.hausa import hausa
 from dictionaries.yoruba import yoruba
 from dictionaries.esan import esan
 from dictionaries.idoma import idoma
+# STORING THE DICTIONARIES
+all_dicts = {
+    "1": ("igbo", igbo),
+    "2": ("hauusa", Hausa),
+    "3": ("yoruba", yoruba),
+    "4": ("esan", Esan),
+    "5": ("idoma", idoma),
+}
