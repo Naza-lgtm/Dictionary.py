@@ -1,30 +1,29 @@
 
-# English to Hausa Dictionary
+# english to hausa dictionary
 
-Hausa = {
-    "come": "Zo",
-    "chair": "Kujera",
-    "water": "Ruwa",
-    "money": "Kudi",
-    "plate": "Faranti",
-    "good morning": "Ina kwana",
-    "thank you": "Na gode",
-    "sit down": "Zauna",
-    "eat food": "Ci abinci",
-    "turn around": "Juya",
-    "stand up": "Tashi",
-    "welcome": "Barka da zuwa",
-    "come home": "Zo gida",
-    "it's beautiful": "Yana da kyau",
-    "go back": "Koma baya",
-    "give me": "Ba ni",
-    "please": "Don Allah",
-    "keep moving": "Ci gaba da tafiya",
-    "go to sleep": "Je ka kwanta",
-    "what is your name": "Menene sunanka?",
-    "hello": "Sannu",
-    "how are you": "Yaya kake?",
-    "im fine": "Lafiya lau",
-    "goodbye": "Sai anjima"
+hausa = {
+    "come": "zo",
+    "chair": "kujera",
+    "water": "ruwa",
+    "money": "kudi",
+    "plate": "faranti",
+    "good morning": "ina kwana",
+    "thank you": "na gode",
+    "sit down": "zauna",
+    "eat food": "ci abinci",
+    "turn around": "juya",
+    "stand up": "tashi",
+    "welcome": "barka da zuwa",
+    "come home": "zo gida",
+    "it's beautiful": "yana da kyau",
+    "go back": "koma baya",
+    "give me": "ba ni",
+    "please": "don Allah",
+    "keep moving": "ci gaba da tafiya",
+    "go to sleep": "je ka kwanta",
+    "what is your name": "menene sunanka?",
+    "hello": "sannu",
+    "how are you": "yaya kake?",
+    "im fine": "lafiya lau",
+    "goodbye": "sai anjima"
 }
-
