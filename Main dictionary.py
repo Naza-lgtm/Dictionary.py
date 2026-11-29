@@ -24,3 +24,14 @@ print("5. Idoma")
 # Ask user for choice and word
 choice = input("Choose a language (1-5): ")
 word = input("Enter English word to translate: ").lower()
+
+# SEARCHING AND DISPLAYING RESULT
+if choice in all_dicts:
+    lang_name, dictionary = all_dicts[choice]
+    result = dictionary.get(word)
+    if result:
+        print(f"{word} in {lang_name} is: {result}")
+    else:
+        print(f"Sorry, '{word}' not found in {lang_name} dictionary.")
+else:
+    print("Invalid choice. Please choose 1 to 5.")
