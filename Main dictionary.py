@@ -21,6 +21,6 @@ print("3. Yoruba")
 print("4. Esan")
 print("5. Idoma")
 
-# PART 4 - Person 4 (Esan) - Ask user for choice and word
+# Ask user for choice and word
 choice = input("Choose a language (1-5): ")
 word = input("Enter English word to translate: ").lower()
