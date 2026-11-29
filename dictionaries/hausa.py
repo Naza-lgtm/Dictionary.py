@@ -1,7 +1,7 @@
 
 # English to Hausa Dictionary
 
-dictionary = {
+Hausa = {
     "come": "Zo",
     "chair": "Kujera",
     "water": "Ruwa",
