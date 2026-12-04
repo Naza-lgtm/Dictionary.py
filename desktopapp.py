@@ -49,6 +49,18 @@ OptionMenu(
     *languages
 ).pack(pady=10)
 
+# WORD INPUT
+Label(
+    window,
+    text="Enter English Word:",
+    font=("Arial", 12),
+    bg="black",
+    fg="white"
+).pack()
+
+word_entry = Entry(window, font=("Arial", 14), width=30)
+word_entry.pack(pady=10)
+
 # TRANSLATION FUNCTION
 def translate():
     word = word_entry.get().lower().strip()
@@ -72,15 +84,3 @@ def translate():
             result_label.config(
                 text=f"'{word}' not found in {language} dictionary."
             )
-
-# WORD INPUT
-Label(
-    window,
-    text="Enter English Word:",
-    font=("Arial", 12),
-    bg="black",
-    fg="white"
-).pack()
-
-word_entry = Entry(window, font=("Arial", 14), width=30)
-word_entry.pack(pady=10)
