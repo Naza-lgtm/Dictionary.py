@@ -29,3 +29,34 @@ Label(
     bg="black",
     fg="white"
 ).pack(pady=20)
+# LANGUAGE DROPDOWN
+Label(
+    window,
+    text="Select Language:",
+    font=("Arial", 12),
+    bg="black",
+    fg="white"
+).pack()
+
+languages = ["Igbo", "Hausa", "Yoruba", "Esan", "Idoma"]
+
+selected_language = StringVar()
+selected_language.set("Select Language")
+
+OptionMenu(
+    window,
+    selected_language,
+    *languages
+).pack(pady=10)
+
+# WORD INPUT
+Label(
+    window,
+    text="Enter English Word:",
+    font=("Arial", 12),
+    bg="black",
+    fg="white"
+).pack()
+
+word_entry = Entry(window, font=("Arial", 14), width=30)
+word_entry.pack(pady=10)
