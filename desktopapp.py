@@ -84,3 +84,23 @@ def translate():
             result_label.config(
                 text=f"'{word}' not found in {language} dictionary."
             )
+# TRANSLATE BUTTON
+Button(
+    window,
+    text="TRANSLATE",
+    font=("Arial", 12, "bold"),
+    command=translate
+).pack(pady=20)
+
+# RESULT
+result_label = Label(
+    window,
+    text="Translation will appear here.",
+    font=("Arial", 13),
+    bg="black",
+    fg="white"
+)
+result_label.pack(pady=20)
+
+# RUN APPLICATION
+window.mainloop()
