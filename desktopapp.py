@@ -15,3 +15,17 @@ all_dicts = {
     "Esan": esan,
     "Idoma": idoma
 }
+# MAIN WINDOW
+window = Tk()
+window.title("Multilingual Dictionary")
+window.geometry("600x500")
+window.configure(bg="black")
+
+# HEADING
+Label(
+    window,
+    text="Multilingual Dictionary",
+    font=("Arial", 18, "bold"),
+    bg="black",
+    fg="white"
+).pack(pady=20)
