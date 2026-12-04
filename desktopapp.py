@@ -49,6 +49,30 @@ OptionMenu(
     *languages
 ).pack(pady=10)
 
+# TRANSLATION FUNCTION
+def translate():
+    word = word_entry.get().lower().strip()
+    language = selected_language.get()
+
+    if language not in all_dicts:
+        result_label.config(text="Please select a language.")
+
+    elif word == "":
+        result_label.config(text="Please enter a word.")
+
+    else:
+        dictionary = all_dicts[language]
+        result = dictionary.get(word)
+
+        if result:
+            result_label.config(
+                text=f"English Word: {word}\nTranslation: {result}"
+            )
+        else:
+            result_label.config(
+                text=f"'{word}' not found in {language} dictionary."
+            )
+
 # WORD INPUT
 Label(
     window,
